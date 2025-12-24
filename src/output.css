@@ -11,6 +11,7 @@
     --color-amber-500: oklch(76.9% 0.188 70.08);
     --color-amber-600: oklch(66.6% 0.179 58.318);
     --color-green-800: oklch(44.8% 0.119 151.328);
+    --color-sky-50: oklch(97.7% 0.013 236.62);
     --color-blue-100: oklch(93.2% 0.032 255.585);
     --color-white: #fff;
     --spacing: 0.25rem;
@@ -201,14 +202,26 @@
   .m-auto {
     margin: auto;
   }
+  .mt-5 {
+    margin-top: calc(var(--spacing) * 5);
+  }
   .mt-7 {
     margin-top: calc(var(--spacing) * 7);
   }
   .mt-8 {
     margin-top: calc(var(--spacing) * 8);
   }
+  .mt-36 {
+    margin-top: calc(var(--spacing) * 36);
+  }
   .mt-44 {
     margin-top: calc(var(--spacing) * 44);
+  }
+  .mb-2 {
+    margin-bottom: calc(var(--spacing) * 2);
+  }
+  .mb-2\.5 {
+    margin-bottom: calc(var(--spacing) * 2.5);
   }
   .mb-7 {
     margin-bottom: calc(var(--spacing) * 7);
@@ -312,6 +325,9 @@
     --tw-gradient-to: var(--color-white);
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
+  .fill-sky-50 {
+    fill: var(--color-sky-50);
+  }
   .p-2 {
     padding: calc(var(--spacing) * 2);
   }
@@ -329,6 +345,9 @@
   }
   .p-7 {
     padding: calc(var(--spacing) * 7);
+  }
+  .text-center {
+    text-align: center;
   }
   .text-2xl {
     font-size: var(--text-2xl);
@@ -352,6 +371,9 @@
   }
   .text-amber-500 {
     color: var(--color-amber-500);
+  }
+  .text-amber-600 {
+    color: var(--color-amber-600);
   }
   .text-white {
     color: var(--color-white);
